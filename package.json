@@ -3,7 +3,7 @@
   "version": "0.10.2",
   "description": "Astro integration for Takt privacy-friendly analytics",
   "license": "MIT",
-  "author": "VSK Studio",
+  "author": "VSK",
   "type": "module",
   "types": "./dist/index.d.ts",
   "keywords": [
